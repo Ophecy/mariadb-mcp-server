@@ -1,0 +1,40 @@
+{
+  "name": "mariadb-mcp-server",
+  "version": "1.0.0",
+  "description": "Token-optimized MCP server for MariaDB/MySQL queries with 75-95% token reduction",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mariadb",
+    "mysql",
+    "database",
+    "sql",
+    "warp",
+    "claude",
+    "ai",
+    "token-optimization"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/votre-username/mariadb-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/votre-username/mariadb-mcp-server/issues"
+  },
+  "homepage": "https://github.com/votre-username/mariadb-mcp-server#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "mariadb": "^3.3.2"
+  }
+}
