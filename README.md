@@ -21,7 +21,7 @@
 ### Étapes
 
 ```bash
-git clone https://github.com/votre-username/mariadb-mcp-server.git
+git clone https://github.com/Ophecy/mariadb-mcp-server.git
 cd mariadb-mcp-server
 npm install
 ```
@@ -225,4 +225,4 @@ MIT License - voir le fichier [LICENSE](LICENSE) pour plus de détails.
 
 ## 📧 Contact
 
-Pour toute question ou suggestion, ouvrez une [issue](https://github.com/votre-username/mariadb-mcp-server/issues).
+Pour toute question ou suggestion, ouvrez une [issue](https://github.com/Ophecy/mariadb-mcp-server/issues).

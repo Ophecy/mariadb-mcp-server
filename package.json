@@ -20,16 +20,16 @@
     "ai",
     "token-optimization"
   ],
-  "author": "Your Name <your.email@example.com>",
+  "author": "Ophecy",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/votre-username/mariadb-mcp-server.git"
+    "url": "https://github.com/Ophecy/mariadb-mcp-server.git"
   },
   "bugs": {
-    "url": "https://github.com/votre-username/mariadb-mcp-server/issues"
+    "url": "https://github.com/Ophecy/mariadb-mcp-server/issues"
   },
-  "homepage": "https://github.com/votre-username/mariadb-mcp-server#readme",
+  "homepage": "https://github.com/Ophecy/mariadb-mcp-server#readme",
   "engines": {
     "node": ">=18.0.0"
   },
