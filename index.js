@@ -147,7 +147,7 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
 
       case 'list_databases': {
         const results = await conn.query('SHOW DATABASES');
-        const dbs = results.map(r => r.Database).join(' ');
+        const dbs = results.map(r => r.Database).join('\n');
         return {
           content: [
             {
@@ -162,7 +162,7 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
         const dbName = args.database || dbConfig.database;
         const query = dbName ? `SHOW TABLES FROM ${dbName}` : 'SHOW TABLES';
         const results = await conn.query(query);
-        const tables = results.map(r => Object.values(r)[0]).join(' ');
+        const tables = results.map(r => Object.values(r)[0]).join('\n');
         return {
           content: [
             {
@@ -178,9 +178,9 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
         const dbName = args.database;
         const fullTableName = dbName ? `${dbName}.${table}` : table;
         const results = await conn.query(`DESCRIBE ${fullTableName}`);
-        // Format: Field|Type|Null|Key|Default|Extra
+        // Format: Field | Type | Null | Key | Default | Extra
         const lines = results.map(r => 
-          `${r.Field}|${r.Type}|${r.Null}|${r.Key || '-'}|${r.Default || '-'}|${r.Extra || '-'}`
+          `${r.Field} | ${r.Type} | ${r.Null} | ${r.Key || '-'} | ${r.Default || '-'} | ${r.Extra || '-'}`
         );
         return {
           content: [
